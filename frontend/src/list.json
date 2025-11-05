@@ -1,0 +1,101 @@
+[
+  
+    {
+        "id":1,
+        "name":"The Bike Guy",
+        "title":"Every night, the sound of his bike echoed through empty streets. No one knew what — or who — he was really searching for.",
+        "price":0,
+        "category":"Free",
+        "image":"/images/thebikeguy.jpg"
+    },
+    
+     {
+        "id":2,
+        "name":"Get Lost in a Good Book",
+        "title":"Escape reality and dive into worlds where every page feels like home.",
+        "price":250,
+        "category":"Fictional",
+        "image":"/images/getlostingood.jpg"
+    },
+    
+     {
+        "id":3,
+        "name":"Maintaing History",
+        "title":"Preserving the echoes of the past, one story at a time.",
+        "price":300,
+        "category":"History",
+        "image":"/images/maintaininghis.jpg"
+    },
+    
+     {
+        "id":4,
+        "name":"Blissful",
+        "title":"Transform your space into a cozy haven of peace and charm.",
+        "price":0,
+        "category":"Free",
+        "image":"/images/blissful.jpg"
+    },
+
+     {
+        "id":5,
+        "name":"Happy Hallowwen",
+        "title":"May your night be full of spooky fun, sweet treats, and magical chills!",
+        "price":300,
+        "category":"Spooky",
+        "image":"/images/halloween.jpg"
+    },
+
+     {
+        "id":6,
+        "name":"Adventure",
+        "title":"Journey where every path leads to a new story, and every step sparks wonder.",
+        "price":300,
+        "category":"Adventure",
+        "image":"/images/adventure.jpg"
+    },
+
+     {
+        "id":7,
+        "name":"Beyond Science",
+        "title":"Where logic ends and mysteries begin — explore the secrets that even science can’t explain.",
+        "price":0,
+        "category":"Free",
+        "image":"/images/sci.jpg"
+    },
+
+     {
+        "id":8,
+        "name":"The Shadow",
+        "title":"In the darkness, truth hides — and every shadow whispers a story untold.",
+        "price":350,
+        "category":"Fictional",
+        "image":"/images/theshadow.jpg"
+    },
+
+     {
+        "id":9,
+        "name":"Trick or Treat",
+        "title":"Knock, knock… sweet surprises or spooky scares — the night’s full of tricks and treats!”",
+        "price":0,
+        "category":"Free",
+        "image":"/images/trickortreat.jpg"
+    },
+
+     {
+        "id":10,
+        "name":"Escape Room",
+        "title":"Locked in a maze of secrets, every clue brings you closer to the truth — or traps you deeper in the game.",
+        "price":0,
+        "category":"Free",
+        "image":"/images/escaperoom.jpg"
+    },
+
+     {
+        "id":11,
+        "name":"Into the Unknown",
+        "title":"Step beyond the edge of certainty, where every path leads to wonder — and every answer sparks a new mystery.",
+        "price":0,
+        "category":"Free",
+        "image":"/images/intotheshadows.jpg"
+    }
+]
